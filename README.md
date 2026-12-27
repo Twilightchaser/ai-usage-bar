@@ -13,7 +13,7 @@ A tiny native Windows desktop dashboard for Gemini and GPT.
 - No API key, no prompt logging, no account email in the desktop state.
 
 ## Quick start
-1. Download the Windows ZIP from [Releases](https://github.com/Twilightchaser/ai-usage-bar/releases), extract it, and run **AIUsageBar.exe**.
+1. Download the [source ZIP](https://github.com/Twilightchaser/ai-usage-bar/archive/refs/heads/main.zip), extract it, build with the included build.ps1, and run **AIUsageBar.exe**.
 2. Install the included `ai-usage-desktop-bridge.user.js` in Tampermonkey (or another compatible userscript manager). Allow its localhost request.
 3. Sign into Gemini and ChatGPT in your own browser. Keep the [Gemini](https://gemini.google.com/app) and [ChatGPT usage](https://chatgpt.com/settings/usage?tab=overview) pages available for updates.
 4. Drag the panel to any screen edge and hover to reveal. The tray icon can restore/hide the panel or reset its position.
